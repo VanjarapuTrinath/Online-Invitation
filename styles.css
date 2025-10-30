@@ -1,0 +1,257 @@
+/* Universal Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f7f6; /* Light background */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+    background-color: #4a148c; /* Deep Purple */
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.nav-brand {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.5em;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+}
+
+.nav-item {
+    color: #ffd700; /* Gold/Yellow for contrast */
+    text-decoration: none;
+    margin-left: 25px;
+    padding: 5px 10px;
+    border: 2px solid transparent;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+.nav-item:hover {
+    border-color: #ffd700;
+    background-color: rgba(255, 215, 0, 0.1);
+    border-radius: 5px;
+}
+
+/* --- Hero Section (index.html) --- */
+.hero-section {
+    flex-grow: 1;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://picsum.photos/1200/800/?random=1') no-repeat center center/cover;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero-content h1 {
+    font-size: 4em;
+    margin-bottom: 0.1em;
+    color: #ffd700;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.hero-content h2 {
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+}
+
+.date-time {
+    font-size: 1.5em;
+    font-weight: 700;
+    margin-bottom: 1.5em;
+    padding: 10px;
+    background-color: rgba(74, 20, 140, 0.8);
+    display: inline-block;
+    border-radius: 8px;
+}
+
+/* --- Details Section (location.html) --- */
+.details-section {
+    flex-grow: 1;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.details-card {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    max-width: 800px;
+    width: 100%;
+}
+
+.details-card h1 {
+    color: #4a148c;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #ffd700;
+    padding-bottom: 10px;
+}
+
+.location-info, .other-info {
+    margin-bottom: 30px;
+}
+
+.location-info h3, .other-info h3 {
+    color: #4a148c;
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+.map-placeholder {
+    height: 250px;
+    background-color: #e0e0e0;
+    border: 1px solid #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #666;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.other-info ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.other-info li {
+    background-color: #f7f3ff;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-left: 5px solid #4a148c;
+    border-radius: 4px;
+}
+
+.note {
+    color: #d32f2f;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+/* --- Common Elements --- */
+.cta-button {
+    display: inline-block;
+    background-color: #ffd700; /* Gold button */
+    color: #4a148c;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 50px;
+    margin-top: 20px;
+    transition: background-color 0.3s, transform 0.2s;
+    border: none;
+}
+
+.cta-button:hover {
+    background-color: #ffc107;
+    transform: translateY(-2px);
+}
+
+.secondary-button {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+.secondary-button:hover {
+    background-color: #ccc;
+    transform: translateY(-2px);
+}
+
+.emoji {
+    font-size: 1.2em;
+    margin-right: 5px;
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: auto; /* Pushes the footer to the bottom */
+}
+/* --- RSVP Form Styles --- */
+.rsvp-form-section {
+    background-color: #f7f3ff; /* Very light purple background */
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+    margin-bottom: 30px;
+}
+
+.rsvp-form-section h3 {
+    color: #4a148c;
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+.rsvp-form p {
+    margin-bottom: 20px;
+    font-style: italic;
+    color: #666;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #4a148c;
+    box-shadow: 0 0 5px rgba(74, 20, 140, 0.3);
+    outline: none;
+}
+
+.rsvp-submit-button {
+    width: 100%;
+    margin-top: 15px;
+    background-color: #4a148c; /* Purple button */
+    color: #fff;
+}
+
+.rsvp-submit-button:hover {
+    background-color: #6a1b9a;
+}
